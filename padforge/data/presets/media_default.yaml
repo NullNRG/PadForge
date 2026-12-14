@@ -1,0 +1,10 @@
+name: media default
+layer: 1
+led: off
+bindings:
+  "1":  {type: media, usage: 0x00CD}
+  "2":  {type: media, usage: 0x00B1}
+  "3":  {type: media, usage: 0x00B0}
+  "13": {type: media, usage: 0x00EA}
+  "14": {type: media, usage: 0x00E2}
+  "15": {type: media, usage: 0x00E9}

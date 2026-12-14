@@ -1,0 +1,9 @@
+name: gaming
+layer: 1
+bindings:
+  "1":  {type: key, mod: 0, code: 0x08}
+  "2":  {type: key, mod: 9, code: 0x15}
+  "3":  {type: macro, strokes: [[1, 2], [1, 0x74]]}
+  "13": {type: media, usage: 0x00EA}
+  "14": {type: media, usage: 0x00E2}
+  "15": {type: media, usage: 0x00E9}

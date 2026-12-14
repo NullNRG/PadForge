@@ -1,0 +1,9 @@
+name: editing
+layer: 1
+bindings:
+  "1":  {type: key, mod: 1, code: 0x1D}
+  "2":  {type: key, mod: 1, code: 0x06}
+  "3":  {type: key, mod: 1, code: 0x16}
+  "13": {type: media, usage: 0x00EA}
+  "14": {type: media, usage: 0x00E2}
+  "15": {type: media, usage: 0x00E9}
